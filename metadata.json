@@ -1,0 +1,6 @@
+{
+  "name": "C++ Interactive Exam Portal",
+  "description": "Interactive C++ programming exam with drag-and-drop code completion, output prediction, multiple choice, code writing, and side question navigation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
